@@ -1,0 +1,67 @@
+# Skill Inspector — Context File
+# Edit this file with your information and load it at the start of each session.
+# Claude will use it to personalize every skill analysis to your actual situation.
+# Lines starting with # are comments and are ignored.
+# ─────────────────────────────────────────────────────────────────────
+
+## WHO YOU ARE
+# Your role and technical profile. Be honest — this calibrates the risk scores.
+# Example: "PM and UX designer, no programming background. I coordinate external dev teams."
+
+PROFILE: [Your role and technical level]
+
+## YOUR MAIN ENVIRONMENT
+# Where do you primarily use Claude? This affects compatibility scores.
+# Options: "Claude.ai Chat", "Claude Code", "Both"
+
+MAIN_ENVIRONMENT: [Claude.ai Chat / Claude Code / Both]
+
+## YOUR ACTIVE PROJECTS
+# List the projects where you might use skills. One per line.
+# Format: PROJECT_NAME: brief description of what it is and what tech it uses
+# Example:
+#   myapp.com: SaaS platform for sports tracking. React frontend, Node backend. External dev team.
+#   Agency work: Brand strategy and pitches. No code, just documents and presentations.
+
+PROJECTS:
+  [Project 1 name]: [brief description]
+  [Project 2 name]: [brief description]
+  [Project 3 name]: [brief description]
+
+## WHAT YOU NEED MOST FROM SKILLS
+# What problems are you actually trying to solve?
+# Example: "Better UI prototypes", "Faster document generation", "Security auditing for my dev team"
+
+NEEDS: [What you're trying to improve or automate]
+
+## WHAT TO AVOID
+# Any hard constraints. Tech you don't want, licenses to avoid, things that require
+# a developer to set up.
+# Example: "No skills that require Python or Node setup. No AGPL licenses. No autonomous agents."
+
+AVOID: [Your constraints]
+
+## TECHNICAL CAPACITY
+# How much technical complexity can you or your team handle?
+# Options: "None — everything must work out of the box"
+#          "Low — a developer can help with setup but not maintenance"
+#          "Medium — developer available for setup and occasional fixes"
+#          "High — full dev team available"
+
+TECHNICAL_CAPACITY: [None / Low / Medium / High]
+
+# ─────────────────────────────────────────────────────────────────────
+# EXAMPLE — delete this block and replace with your own data
+# ─────────────────────────────────────────────────────────────────────
+#
+# PROFILE: PM and UX designer. I bridge strategy and external dev teams. Not a programmer.
+# MAIN_ENVIRONMENT: Claude.ai Chat
+# PROJECTS:
+#   racetracker.es: SaaS for sports expedition tracking. React + Node. External dev team.
+#   airolo-suite: CRM for hospitality business. Being built from scratch. External dev.
+#   agency: Brand strategy, pitches, documents. No code involved.
+# NEEDS: Better prototypes, faster proposals, security audit for dev team
+# AVOID: No AGPL licenses. No autonomous agents without checkpoints. No heavy Python/Node setup.
+# TECHNICAL_CAPACITY: Medium — developer available for setup
+#
+# ─────────────────────────────────────────────────────────────────────
